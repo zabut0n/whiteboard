@@ -1,0 +1,6 @@
+{
+  "name": "SoraBoard",
+  "description": "フォルダ管理と直線入力モードを備えた、シンプルで使いやすいブラウザ向けホワイトボードアプリ。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
